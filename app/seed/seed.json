@@ -109,18 +109,6 @@
    "grp": "jenama"
   },
   {
-   "key": "dev_cost",
-   "value": "RM 0.00",
-   "type": "text",
-   "grp": "kpi"
-  },
-  {
-   "key": "dev_cost_label",
-   "value": "Kos Pembangunan System (In-House KIK)",
-   "type": "text",
-   "grp": "kpi"
-  },
-  {
    "key": "market_value",
    "value": "RM 30,000.00 – RM 55,000.00",
    "type": "text",

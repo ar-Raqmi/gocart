@@ -5,7 +5,7 @@ import { Workflow, WorkflowError } from "../core/workflow";
 import { requireRole } from "../middleware";
 import { problemPage, render } from "../ui/pages";
 import { applyAction, refusal, requestParam } from "./stor";
-import { decidePage, kelulusanPage } from "../views/pelulus/pages";
+import { decidePage, kelulusanPage, selesaiPage } from "../views/pelulus/pages";
 import { fromStatuses, statusMap } from "../views/stor/format";
 
 type Ctx = Context<AppEnv>;
@@ -17,13 +17,18 @@ for (const prefix of ["/kelulusan"]) pelulus.use(`${prefix}/*`, guard);
 pelulus.get("/kelulusan", async (c) => {
   const { repos, t, user } = c.var;
   const role = user?.role_code ?? "";
+  const [transitions, statuses] = await Promise.all([repos.workflow.transitions(), repos.workflow.statuses()]);
+  const pending = await repos.requests.listPage({ statuses: fromStatuses(transitions, role) }, pageNumber(c.req.query("p")));
+  return render(c, { title: t("pelulus.title"), body: kelulusanPage({ t, pending, statuses: statusMap(statuses) }) });
+});
+
+pelulus.get("/kelulusan/selesai", async (c) => {
+  const { repos, t, user } = c.var;
+  const role = user?.role_code ?? "";
   const [transitions, statuses, steps] = await Promise.all([repos.workflow.transitions(), repos.workflow.statuses(), repos.workflow.steps()]);
-  const ownActions = transitions.filter((row) => row.role_code === role).map((row) => row.action);
-  const [pending, decided] = await Promise.all([
-    repos.requests.listPage({ statuses: fromStatuses(transitions, role) }, pageNumber(c.req.query("p"))),
-    repos.requests.listPage({ actedByRole: { role, actions: ownActions } }, pageNumber(c.req.query("d"))),
-  ]);
-  return render(c, { title: t("pelulus.title"), body: kelulusanPage({ t, pending, decided, statuses: statusMap(statuses), steps }) });
+  const actions = transitions.filter((row) => row.role_code === role).map((row) => row.action);
+  const decided = await repos.requests.listPage({ actedByRole: { role, actions } }, pageNumber(c.req.query("p")));
+  return render(c, { title: t("nav.selesai"), body: selesaiPage({ t, decided, statuses: statusMap(statuses), steps }) });
 });
 
 async function showDecision(c: Ctx, note = "", error = "", status: 200 | 422 = 200): Promise<Response> {

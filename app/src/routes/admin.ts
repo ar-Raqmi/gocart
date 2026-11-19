@@ -54,7 +54,7 @@ admin.get("/admin", async (c) => {
     repos.requests.countByStatus(), repos.workflow.statuses(), repos.audit.recent(8)]);
   const requestCount = [...counts.values()].reduce((sum, n) => sum + n, 0);
   const board = new KpiBoard({ kpis, baselines, events, requestCount, t });
-  const model = { settings, cards: board.cards(), bars: board.stageBars(), total: board.total(), statuses, counts, audit, logo: logoUrl(settings) };
+  const model = { cards: board.cards(), bars: board.stageBars(), total: board.total(), statuses, counts, audit, logo: logoUrl(settings) };
   return show(c, t("admin.dash.title"), dashboardPage(view(c), model), 200, "board");
 });
 

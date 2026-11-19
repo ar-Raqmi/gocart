@@ -8,7 +8,7 @@ import { icon } from "../../ui/icons";
 import { isoDate, percent } from "../stor/format";
 import { type ItemColumn, actionFoot, formError, history, itemsTable, qty, requestHead, requestLedger, detailModal } from "../stor/parts";
 
-// /kelulusan (designs 12 + 13) and /kelulusan/:id (design 12 modal as a page).
+// /kelulusan (designs 12 + 13), /kelulusan/selesai (decided requests) and /kelulusan/:id (design 12 modal as a page).
 
 export interface Case { request: RequestRow; items: RequestItemRow[]; events: RequestEventRow[] }
 
@@ -45,9 +45,9 @@ function filed(t: Translate, request: RequestRow, statuses: Map<string, StatusRo
 </article>`;
 }
 
-export interface QueueView {
-  t: Translate; pending: Paged<RequestRow>; decided: Paged<RequestRow>; statuses: Map<string, StatusRow>; steps: WorkflowStepRow[];
-}
+export interface QueueView { t: Translate; pending: Paged<RequestRow>; statuses: Map<string, StatusRow> }
+
+export interface DecidedView { t: Translate; decided: Paged<RequestRow>; statuses: Map<string, StatusRow>; steps: WorkflowStepRow[] }
 
 export function kelulusanPage(view: QueueView): SafeHtml {
   const { t, statuses } = view;
@@ -55,10 +55,14 @@ export function kelulusanPage(view: QueueView): SafeHtml {
   const open = (request: RequestRow) => linkButton(`/kelulusan/${request.id}`, t("pelulus.open"), { variant: "primary", size: "sm" });
   return html`${pageHead({ title: t("pelulus.title"), action: count })}
 ${requestLedger({ t, prefix: "pelulus", requests: view.pending.rows, statuses, actions: open })}
-${pager(t, view.pending, pageLinks("/kelulusan", { d: view.decided.page }, "p"))}
-<h3 class="sech filed">${t("pelulus.filed.title", { n: view.decided.total })}</h3>
+${pager(t, view.pending, pageLinks("/kelulusan", {}, "p"))}`;
+}
+
+export function selesaiPage(view: DecidedView): SafeHtml {
+  const { t, statuses } = view;
+  return html`${pageHead({ title: t("pelulus.filed.title", { n: view.decided.total }) })}
 ${view.decided.rows.map((request) => filed(t, request, statuses, view.steps))}
-${pager(t, view.decided, pageLinks("/kelulusan", { p: view.pending.page }, "d"))}`;
+${pager(t, view.decided, pageLinks("/kelulusan/selesai", {}, "p"))}`;
 }
 
 export interface DecideView { t: Translate; entry: Case; statuses: Map<string, StatusRow>; actions: TransitionRow[]; note: string; error: string }

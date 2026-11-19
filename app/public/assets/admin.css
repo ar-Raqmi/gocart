@@ -6,9 +6,6 @@
 .kban::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;border-top:1px solid var(--focus-ring);border-bottom:1px solid var(--focus-ring);opacity:.7}
 .kban>*{position:relative}
 .kban h1{font:500 22px/28px var(--f-display);font-variation-settings:"opsz" 24;margin:0;letter-spacing:-.01em}
-.kban .rm{display:flex;align-items:baseline;gap:12px}
-.kban .rm .v{font:500 32px/1 var(--f-display);font-variation-settings:"opsz" 36;letter-spacing:-.02em;color:var(--paper)}
-.kban .rm .k{font-size:12px;color:var(--bar-muted)}
 .kpis{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));margin:0 48px;border-bottom:1px solid var(--ink)}
 .kpi{padding:24px 18px 22px;position:relative}
 .kpi+.kpi{border-left:1px solid var(--rule)}

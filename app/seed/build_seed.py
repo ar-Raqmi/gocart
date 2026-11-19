@@ -199,7 +199,6 @@ SETTINGS = [  # key, value, type, group
     ("demo_mode", "true", "bool", "akses"), ("session_hours", "12", "number", "akses"),
     ("lockout_attempts", "5", "number", "akses"), ("lockout_minutes", "15", "number", "akses"),
     ("copyright", "Majlis Perbandaran Selayang © 2026 Hak Cipta Terpelihara", "text", "jenama"),
-    ("dev_cost", "RM 0.00", "text", "kpi"), ("dev_cost_label", "Kos Pembangunan System (In-House KIK)", "text", "kpi"),
     ("market_value", "RM 30,000.00 – RM 55,000.00", "text", "kpi"),
     ("kewps8_circular", "Pekeliling Perbendaharaan Malaysia", "text", "kewps8"),
     ("kewps8_annex", "AM 6.5 Lampiran B", "text", "kewps8"), ("kewps8_code", "KEW.PS-8", "text", "kewps8"),

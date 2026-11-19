@@ -37,6 +37,12 @@
     "icon": "stamp"
   },
   {
+    "role": "pelulus",
+    "path": "/kelulusan/selesai",
+    "label_key": "nav.selesai",
+    "icon": "check"
+  },
+  {
     "role": "admin",
     "path": "/admin",
     "label_key": "admin.tab.dash",

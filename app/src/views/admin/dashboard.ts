@@ -5,10 +5,10 @@ import { icon } from "../../ui/icons";
 import type { AdminView } from "./frame";
 import { type KpiCard, type StageBar, hours } from "./kpi";
 
-// Design 16 (admin KIK dashboard): banner with dev cost, KPI cards, manual-vs-GoCart bars, status donut, audit log.
+// Design 16 (admin KIK dashboard): banner, KPI cards, manual-vs-GoCart bars, status donut, audit log.
 
 export interface DashboardModel {
-  settings: Map<string, string>; cards: KpiCard[]; bars: StageBar[]; total: StageBar;
+  cards: KpiCard[]; bars: StageBar[]; total: StageBar;
   statuses: StatusRow[]; counts: Map<string, number>; audit: AuditRow[]; logo: string;
 }
 
@@ -17,15 +17,13 @@ const LABEL_W = 130;
 const BAR_W = 380;
 const ROW_H = 56;
 
-function banner(view: AdminView, settings: Map<string, string>): SafeHtml {
-  const { t } = view;
-  return html`<section class="kban"><h1>${t("admin.dash.title")}</h1>
-<div class="rm"><div class="v">${settings.get("dev_cost")}</div><div class="k">${settings.get("dev_cost_label")}</div></div></section>`;
+function banner(view: AdminView): SafeHtml {
+  return html`<section class="kban"><h1>${view.t("admin.dash.title")}</h1></section>`;
 }
 
-function kpiCard(view: AdminView, card: KpiCard, index: number): SafeHtml {
+function kpiCard(view: AdminView, card: KpiCard): SafeHtml {
   const { t } = view;
-  return html`<div class="kpi" style="--c:var(--${card.tone})"><span class="micro">${index + 1}. ${t(card.row.label_key)}</span>
+  return html`<div class="kpi" style="--c:var(--${card.tone})"><span class="micro">${t(card.row.label_key)}</span>
 <div class="v"><b>${card.value}</b></div>
 <div class="tg"><span class="micro">${t("admin.kpi.target")}</span> ${card.row.target}</div>
 <div class="d">${icon(card.tone === "buku" ? "check" : "chart", "sm")}<span>${card.detail}</span></div></div>`;
@@ -89,8 +87,8 @@ export function auditLog(rows: AuditRow[]): SafeHtml {
 
 export function dashboardPage(view: AdminView, model: DashboardModel): SafeHtml {
   const { t } = view;
-  return html`${banner(view, model.settings)}
-<div class="kpis" style="--n:${Math.max(model.cards.length, 1)}">${model.cards.map((card, i) => kpiCard(view, card, i))}</div>
+  return html`${banner(view)}
+<div class="kpis" style="--n:${Math.max(model.cards.length, 1)}">${model.cards.map((card) => kpiCard(view, card))}</div>
 <div class="charts">
   <div class="chart"><div class="ch"><span class="t">${icon("clock", "sm")}${t("admin.chart.time")}</span><span class="u">${t("admin.chart.unit")}</span></div>
     <div class="key"><span><i class="m"></i>${t("admin.chart.manual")}</span><span><i class="g"></i>${t("admin.chart.gocart")}</span></div>${timeChart(view, model.bars, model.total)}</div>
