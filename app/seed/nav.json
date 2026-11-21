@@ -1,0 +1,85 @@
+[
+  {
+    "role": "pemohon",
+    "path": "/katalog",
+    "label_key": "nav.katalog",
+    "icon": "cart",
+    "also": "/troli"
+  },
+  {
+    "role": "pemohon",
+    "path": "/permohonan",
+    "label_key": "nav.permohonan",
+    "icon": "clock"
+  },
+  {
+    "role": "stor",
+    "path": "/stor",
+    "label_key": "nav.stor",
+    "icon": "boxes"
+  },
+  {
+    "role": "stor",
+    "path": "/stor/serahan",
+    "label_key": "nav.serahan",
+    "icon": "truck"
+  },
+  {
+    "role": "stor",
+    "path": "/stor/inventori",
+    "label_key": "nav.inventori",
+    "icon": "warehouse"
+  },
+  {
+    "role": "pelulus",
+    "path": "/kelulusan",
+    "label_key": "nav.kelulusan",
+    "icon": "stamp"
+  },
+  {
+    "role": "admin",
+    "path": "/admin",
+    "label_key": "admin.tab.dash",
+    "icon": "chart"
+  },
+  {
+    "role": "admin",
+    "path": "/admin/permohonan",
+    "label_key": "admin.tab.requests",
+    "icon": "clip"
+  },
+  {
+    "role": "admin",
+    "path": "/admin/audit",
+    "label_key": "admin.tab.audit",
+    "icon": "clock"
+  },
+  {
+    "role": "admin",
+    "path": "/admin/tetapan",
+    "also": "/admin/teks /admin/tema",
+    "label_key": "admin.tab.system",
+    "icon": "edit"
+  },
+  {
+    "role": "admin",
+    "path": "/admin/data/jabatan",
+    "also": "/admin/data/kategori /admin/data/pengguna /admin/data/stok",
+    "label_key": "admin.tab.data",
+    "icon": "boxes"
+  },
+  {
+    "role": "admin",
+    "path": "/admin/data/status",
+    "also": "/admin/data/langkah /admin/data/peralihan /admin/data/peranan /admin/data/navigasi",
+    "label_key": "admin.tab.aliran",
+    "icon": "truck"
+  },
+  {
+    "role": "admin",
+    "path": "/admin/data/kpi",
+    "also": "/admin/data/garis-dasar",
+    "label_key": "admin.tab.kpi",
+    "icon": "stamp"
+  }
+]

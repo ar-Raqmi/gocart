@@ -1,0 +1,222 @@
+[
+  {
+    "name": "paper",
+    "value": "#F5F1E8",
+    "grp": "kertas"
+  },
+  {
+    "name": "paper-dark",
+    "value": "#ECE6D9",
+    "grp": "kertas"
+  },
+  {
+    "name": "paper-deep",
+    "value": "#E3DBCB",
+    "grp": "kertas"
+  },
+  {
+    "name": "leaf",
+    "value": "#FBF9F4",
+    "grp": "kertas"
+  },
+  {
+    "name": "white",
+    "value": "#FFFFFF",
+    "grp": "kertas"
+  },
+  {
+    "name": "rule",
+    "value": "#D9D1C2",
+    "grp": "kertas"
+  },
+  {
+    "name": "rule-soft",
+    "value": "#E8E2D5",
+    "grp": "kertas"
+  },
+  {
+    "name": "field-line",
+    "value": "#C9C0AF",
+    "grp": "kertas"
+  },
+  {
+    "name": "ink",
+    "value": "#231A1A",
+    "grp": "teks"
+  },
+  {
+    "name": "ink-2",
+    "value": "#5F5454",
+    "grp": "teks"
+  },
+  {
+    "name": "ink-3",
+    "value": "#8E8484",
+    "grp": "teks"
+  },
+  {
+    "name": "dakwat",
+    "value": "#B71C1C",
+    "grp": "utama"
+  },
+  {
+    "name": "dakwat-deep",
+    "value": "#7F0000",
+    "grp": "utama"
+  },
+  {
+    "name": "dakwat-tint",
+    "value": "",
+    "grp": "utama"
+  },
+  {
+    "name": "dakwat-line",
+    "value": "",
+    "grp": "utama"
+  },
+  {
+    "name": "buku",
+    "value": "#2F6B4C",
+    "grp": "sokongan"
+  },
+  {
+    "name": "buku-tint",
+    "value": "#E2EFE6",
+    "grp": "sokongan"
+  },
+  {
+    "name": "buku-line",
+    "value": "",
+    "grp": "sokongan"
+  },
+  {
+    "name": "meterai",
+    "value": "#A8322A",
+    "grp": "sokongan"
+  },
+  {
+    "name": "meterai-tint",
+    "value": "#F6E3DF",
+    "grp": "sokongan"
+  },
+  {
+    "name": "tembaga",
+    "value": "#A9761E",
+    "grp": "sokongan"
+  },
+  {
+    "name": "tembaga-deep",
+    "value": "",
+    "grp": "sokongan"
+  },
+  {
+    "name": "tembaga-tint",
+    "value": "#F6EDD8",
+    "grp": "sokongan"
+  },
+  {
+    "name": "focus-ring",
+    "value": "#F2C14E",
+    "grp": "sokongan"
+  },
+  {
+    "name": "bar-text",
+    "value": "#DAD0CE",
+    "grp": "jalur"
+  },
+  {
+    "name": "bar-muted",
+    "value": "#B0A3A1",
+    "grp": "jalur"
+  },
+  {
+    "name": "bar-rule",
+    "value": "#4D4242",
+    "grp": "jalur"
+  },
+  {
+    "name": "st-semakan",
+    "value": "#8A5A0B",
+    "grp": "status"
+  },
+  {
+    "name": "st-semakan-tint",
+    "value": "#F7EBD3",
+    "grp": "status"
+  },
+  {
+    "name": "st-kelulusan",
+    "value": "#A9761E",
+    "grp": "status"
+  },
+  {
+    "name": "st-kelulusan-tint",
+    "value": "#F6EDD8",
+    "grp": "status"
+  },
+  {
+    "name": "st-disyor",
+    "value": "#8E1B1B",
+    "grp": "status"
+  },
+  {
+    "name": "st-disyor-tint",
+    "value": "",
+    "grp": "status"
+  },
+  {
+    "name": "st-lulus",
+    "value": "#2F6B4C",
+    "grp": "status"
+  },
+  {
+    "name": "st-lulus-tint",
+    "value": "",
+    "grp": "status"
+  },
+  {
+    "name": "st-proses",
+    "value": "#1F5E7A",
+    "grp": "status"
+  },
+  {
+    "name": "st-proses-tint",
+    "value": "#E1EEF3",
+    "grp": "status"
+  },
+  {
+    "name": "st-sedia",
+    "value": "#0E6B5C",
+    "grp": "status"
+  },
+  {
+    "name": "st-sedia-tint",
+    "value": "#DDF0EA",
+    "grp": "status"
+  },
+  {
+    "name": "st-selesai",
+    "value": "#231A1A",
+    "grp": "status"
+  },
+  {
+    "name": "st-selesai-tint",
+    "value": "#ECE9E2",
+    "grp": "status"
+  },
+  {
+    "name": "st-tolak",
+    "value": "#231A1A",
+    "grp": "status"
+  },
+  {
+    "name": "st-tolak-tint",
+    "value": "",
+    "grp": "status"
+  },
+  {
+    "name": "st-tolak-strike",
+    "value": "#FF5A4F",
+    "grp": "status"
+  }
+]

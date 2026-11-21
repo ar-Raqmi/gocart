@@ -1,0 +1,13 @@
+name = "go-cart"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gocart-db"
+database_id = "f7da24ab-7beb-4fba-a491-da57adc098aa"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "gocart-media"

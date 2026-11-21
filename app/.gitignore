@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+__pycache__/
+.pytest_cache/
+test/e2e/shots/
+.local-admin.txt
+.deploy/
+.deploy-admin.txt

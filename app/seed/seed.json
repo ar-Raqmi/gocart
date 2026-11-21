@@ -1,0 +1,1104 @@
+{
+ "settings": [
+  {
+   "key": "app_name",
+   "value": "GoCart",
+   "type": "text",
+   "grp": "jenama"
+  },
+  {
+   "key": "app_badge",
+   "value": "e-KEW.PS-8 v2.0",
+   "type": "text",
+   "grp": "jenama"
+  },
+  {
+   "key": "app_expansion",
+   "value": "Government Cart",
+   "type": "text",
+   "grp": "jenama"
+  },
+  {
+   "key": "system_title",
+   "value": "Sistem Permohonan Stok Digital Stor Utama MPS",
+   "type": "text",
+   "grp": "jenama"
+  },
+  {
+   "key": "org_name",
+   "value": "Majlis Perbandaran Selayang",
+   "type": "text",
+   "grp": "organisasi"
+  },
+  {
+   "key": "org_short",
+   "value": "MPS",
+   "type": "text",
+   "grp": "organisasi"
+  },
+  {
+   "key": "dept_name",
+   "value": "Jabatan Khidmat Pengurusan",
+   "type": "text",
+   "grp": "organisasi"
+  },
+  {
+   "key": "store_name",
+   "value": "Stor Utama MPS",
+   "type": "text",
+   "grp": "organisasi"
+  },
+  {
+   "key": "kik_group",
+   "value": "Administra",
+   "type": "text",
+   "grp": "organisasi"
+  },
+  {
+   "key": "kik_event",
+   "value": "Pertandingan Cetus Idea KIK 5.0 MPS 2026",
+   "type": "text",
+   "grp": "organisasi"
+  },
+  {
+   "key": "logo",
+   "value": "mps-logo.png",
+   "type": "image",
+   "grp": "jenama"
+  },
+  {
+   "key": "ref_format",
+   "value": "GOCART/MPS/{tahun}/{bil:3}",
+   "type": "format",
+   "grp": "aliran"
+  },
+  {
+   "key": "qr_format",
+   "value": "QR-{ref}-MPS",
+   "type": "format",
+   "grp": "aliran"
+  },
+  {
+   "key": "demo_mode",
+   "value": "true",
+   "type": "bool",
+   "grp": "akses"
+  },
+  {
+   "key": "session_hours",
+   "value": "12",
+   "type": "number",
+   "grp": "akses"
+  },
+  {
+   "key": "lockout_attempts",
+   "value": "5",
+   "type": "number",
+   "grp": "akses"
+  },
+  {
+   "key": "lockout_minutes",
+   "value": "15",
+   "type": "number",
+   "grp": "akses"
+  },
+  {
+   "key": "copyright",
+   "value": "Majlis Perbandaran Selayang © 2026 Hak Cipta Terpelihara",
+   "type": "text",
+   "grp": "jenama"
+  },
+  {
+   "key": "dev_cost",
+   "value": "RM 0.00",
+   "type": "text",
+   "grp": "kpi"
+  },
+  {
+   "key": "dev_cost_label",
+   "value": "Kos Pembangunan System (In-House KIK)",
+   "type": "text",
+   "grp": "kpi"
+  },
+  {
+   "key": "market_value",
+   "value": "RM 30,000.00 – RM 55,000.00",
+   "type": "text",
+   "grp": "kpi"
+  },
+  {
+   "key": "kewps8_circular",
+   "value": "Pekeliling Perbendaharaan Malaysia",
+   "type": "text",
+   "grp": "kewps8"
+  },
+  {
+   "key": "kewps8_annex",
+   "value": "AM 6.5 Lampiran B",
+   "type": "text",
+   "grp": "kewps8"
+  },
+  {
+   "key": "kewps8_code",
+   "value": "KEW.PS-8",
+   "type": "text",
+   "grp": "kewps8"
+  },
+  {
+   "key": "kewps8_title",
+   "value": "BORANG PERMOHONAN STOK",
+   "type": "text",
+   "grp": "kewps8"
+  },
+  {
+   "key": "kewps8_subtitle",
+   "value": "(INDIVIDU KEPADA STOR)",
+   "type": "text",
+   "grp": "kewps8"
+  },
+  {
+   "key": "kewps8_rows",
+   "value": "10",
+   "type": "number",
+   "grp": "kewps8"
+  }
+ ],
+ "departments": [
+  "Jabatan Khidmat Pengurusan",
+  "Jabatan Perancangan Bandar",
+  "Stor Utama MPS",
+  "Unit Inovasi & IT MPS",
+  "Bahagian Khidmat Pengurusan",
+  "Stor Utama JKP MPS",
+  "Jabatan Khidmat Pengurusan MPS",
+  "Jabatan Perbendaharaan"
+ ],
+ "roles": [
+  "pemohon",
+  "stor",
+  "pelulus",
+  "admin"
+ ],
+ "users": [
+  {
+   "key": "a_pemohon",
+   "staff_no": "MPS-10482",
+   "name": "Ahmad Razali bin Hassan",
+   "title": "Penolong Pegawai Tadbir N29",
+   "department": "Jabatan Khidmat Pengurusan",
+   "role": "pemohon",
+   "demo": 1
+  },
+  {
+   "key": "a_stor",
+   "staff_no": "MPS-08831",
+   "name": "Khairul Anuar bin Zulkifli",
+   "title": "Pegawai Stor & Penyemak Stok N19",
+   "department": "Stor Utama MPS",
+   "role": "stor",
+   "demo": 1
+  },
+  {
+   "key": "a_pelulus",
+   "staff_no": "MPS-00219",
+   "name": "Datin Noraini binti Sulaiman",
+   "title": "Ketua Jabatan / Pengarah Khidmat Pengurusan",
+   "department": "Jabatan Khidmat Pengurusan",
+   "role": "pelulus",
+   "demo": 1
+  },
+  {
+   "key": "a_admin",
+   "staff_no": "MPS-ADM01",
+   "name": "Administrator KIK MPS",
+   "title": "Pegawai Analitis KIK 5.0",
+   "department": "Unit Inovasi & IT MPS",
+   "role": "admin",
+   "demo": 1
+  },
+  {
+   "key": "a_siti_sarah",
+   "staff_no": "MPS-11204",
+   "name": "Siti Sarah binti Mohamad",
+   "title": "Perancang Bandar J41",
+   "department": "Jabatan Perancangan Bandar",
+   "role": "pemohon",
+   "demo": 1
+  },
+  {
+   "key": "b_pemohon",
+   "staff_no": "MPS-1042",
+   "name": "Encik Ahmad Faizal",
+   "title": "Penolong Pegawai Tadbir (N29)",
+   "department": "Bahagian Khidmat Pengurusan",
+   "role": "pemohon",
+   "demo": 1
+  },
+  {
+   "key": "b_stor",
+   "staff_no": "MPS-0815",
+   "name": "Puan Norazlina",
+   "title": "Penolong Pegawai Tadbir Stor (N29)",
+   "department": "Stor Utama JKP MPS",
+   "role": "stor",
+   "demo": 1
+  },
+  {
+   "key": "b_pelulus",
+   "staff_no": "MPS-0309",
+   "name": "Tuan Haji Razak",
+   "title": "Ketua Jabatan Khidmat Pengurusan (N48)",
+   "department": "Jabatan Khidmat Pengurusan MPS",
+   "role": "pelulus",
+   "demo": 1
+  },
+  {
+   "key": "b_siti_hajar",
+   "staff_no": null,
+   "name": "Puan Siti Hajar",
+   "title": "Pembantu Tadbir (N19)",
+   "department": "Jabatan Perbendaharaan",
+   "role": "pemohon",
+   "demo": 1
+  }
+ ],
+ "categories": [
+  "Kertas",
+  "Alat Tulis",
+  "Fail & Folder",
+  "Peralatan Pejabat",
+  "Sampul & Surat",
+  "Pengurusan Fail",
+  "Kertas Khas & Cetakan",
+  "Aksesori ICT & Pencetak"
+ ],
+ "stock_items": [
+  {
+   "code": "STK-001",
+   "name": "Kertas A4 80gsm Putih",
+   "unit": "Rim",
+   "balance": 150,
+   "category": "Kertas",
+   "colour": "Putih Bersih",
+   "spec": "210mm x 297mm, 80gsm, Kualiti Tinggi",
+   "unit_price_sen": 1250,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-001.png"
+  },
+  {
+   "code": "STK-002",
+   "name": "Kertas A3 80gsm Putih",
+   "unit": "Rim",
+   "balance": 12,
+   "category": "Kertas",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-002.png"
+  },
+  {
+   "code": "STK-003",
+   "name": "Pen Ballpoint 0.7mm (Hitam)",
+   "unit": "Kotak",
+   "balance": 65,
+   "category": "Alat Tulis",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-003.png"
+  },
+  {
+   "code": "STK-004",
+   "name": "Pen Ballpoint 0.7mm (Biru)",
+   "unit": "Kotak",
+   "balance": 80,
+   "category": "Alat Tulis",
+   "colour": "Biru",
+   "spec": "Mata 0.7mm, Dakwat Kalis Air",
+   "unit_price_sen": 840,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-004.png"
+  },
+  {
+   "code": "STK-005",
+   "name": "Pen Gel 0.5mm (Merah)",
+   "unit": "Kotak",
+   "balance": 30,
+   "category": "Alat Tulis",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-005.png"
+  },
+  {
+   "code": "STK-006",
+   "name": "Fail Lever Arch Putih 2-Inch",
+   "unit": "Unit",
+   "balance": 95,
+   "category": "Fail & Folder",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-006.png"
+  },
+  {
+   "code": "STK-007",
+   "name": "Fail Poket Plastik Clear Holder",
+   "unit": "Pak",
+   "balance": 50,
+   "category": "Fail & Folder",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-007.png"
+  },
+  {
+   "code": "STK-008",
+   "name": "Stapler Heavy Duty No.10",
+   "unit": "Buah",
+   "balance": 20,
+   "category": "Peralatan Pejabat",
+   "colour": "Hitam / Kelabu Metalik",
+   "spec": "Kapasiti sehingga 100 helai kertas",
+   "unit_price_sen": 3450,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-008.png"
+  },
+  {
+   "code": "STK-009",
+   "name": "Dawai Kokot (Staple Bullet) No.10",
+   "unit": "Kotak",
+   "balance": 110,
+   "category": "Peralatan Pejabat",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-009.png"
+  },
+  {
+   "code": "STK-010",
+   "name": "Sampul Surat C4 Rasmi MPS (Berlogo)",
+   "unit": "Pak",
+   "balance": 75,
+   "category": "Sampul & Surat",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-010.png"
+  },
+  {
+   "code": "STK-011",
+   "name": "Sampul Surat DL Putih (Window)",
+   "unit": "Pak",
+   "balance": 90,
+   "category": "Sampul & Surat",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-011.png"
+  },
+  {
+   "code": "STK-012",
+   "name": "Penyepit Kertas (Paper Clip 33mm)",
+   "unit": "Kotak",
+   "balance": 85,
+   "category": "Peralatan Pejabat",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-012.png"
+  },
+  {
+   "code": "STK-013",
+   "name": "Sticky Notes 3x3 Kuning",
+   "unit": "Pak",
+   "balance": 60,
+   "category": "Alat Tulis",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-013.png"
+  },
+  {
+   "code": "STK-014",
+   "name": "Pembaris Keluli 30cm (12 Inch)",
+   "unit": "Batang",
+   "balance": 40,
+   "category": "Peralatan Pejabat",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-014.png"
+  },
+  {
+   "code": "STK-015",
+   "name": "Dakwat Cap Stamp Pad (Biru)",
+   "unit": "Botol",
+   "balance": 25,
+   "category": "Peralatan Pejabat",
+   "colour": "",
+   "spec": "",
+   "unit_price_sen": null,
+   "min_level": 10,
+   "warn_level": 30,
+   "image_key": "stok/STK-015.png"
+  },
+  {
+   "code": "STK-016",
+   "name": "Fail Rimba (Arch Lever File)",
+   "unit": "Unit",
+   "balance": 68,
+   "category": "Pengurusan Fail",
+   "min_level": 10,
+   "warn_level": 30,
+   "colour": "Hitam / Biru Gelap",
+   "spec": "Tulang Belakang 3 Inci, Penutup Keras",
+   "unit_price_sen": 690,
+   "image_key": "stok/STK-016.png"
+  },
+  {
+   "code": "STK-017",
+   "name": "Rim Kertas Sijil (160gsm)",
+   "unit": "Pek (100 Helai)",
+   "balance": 25,
+   "category": "Kertas Khas & Cetakan",
+   "min_level": 10,
+   "warn_level": 30,
+   "colour": "Krim / Ivory",
+   "spec": "Saiz A4, 160gsm, Bertekstur Halus",
+   "unit_price_sen": 1800,
+   "image_key": "stok/STK-017.svg"
+  },
+  {
+   "code": "STK-018",
+   "name": "Katrij Toner Pencetak Laser",
+   "unit": "Unit",
+   "balance": 19,
+   "category": "Aksesori ICT & Pencetak",
+   "min_level": 10,
+   "warn_level": 30,
+   "colour": "Hitam",
+   "spec": "Kapasiti 2,500 muka surat (HP/Canon)",
+   "unit_price_sen": 18500,
+   "image_key": "stok/STK-018.png"
+  }
+ ],
+ "statuses": [
+  {
+   "code": "menunggu_semakan_stor",
+   "label": "Menunggu Semakan Stor",
+   "stamp_style": "semakan",
+   "color_token": "st-semakan",
+   "step_no": 2,
+   "is_terminal": 0
+  },
+  {
+   "code": "menunggu_kelulusan",
+   "label": "Menunggu Kelulusan",
+   "stamp_style": "kelulusan",
+   "color_token": "st-kelulusan",
+   "step_no": 3,
+   "is_terminal": 0
+  },
+  {
+   "code": "diluluskan",
+   "label": "Diluluskan",
+   "stamp_style": "lulus",
+   "color_token": "st-lulus",
+   "step_no": 4,
+   "is_terminal": 0
+  },
+  {
+   "code": "dalam_proses",
+   "label": "Dalam Proses Pengeluaran",
+   "stamp_style": "proses",
+   "color_token": "st-proses",
+   "step_no": 4,
+   "is_terminal": 0
+  },
+  {
+   "code": "sedia_diambil",
+   "label": "Sedia Diambil",
+   "stamp_style": "sedia",
+   "color_token": "st-sedia",
+   "step_no": 5,
+   "is_terminal": 0
+  },
+  {
+   "code": "selesai",
+   "label": "Selesai",
+   "stamp_style": "selesai",
+   "color_token": "st-selesai",
+   "step_no": 6,
+   "is_terminal": 1
+  },
+  {
+   "code": "ditolak",
+   "label": "Ditolak",
+   "stamp_style": "tolak",
+   "color_token": "st-tolak",
+   "step_no": 3,
+   "is_terminal": 1
+  }
+ ],
+ "workflow_steps": [
+  {
+   "no": 1,
+   "title": "Hantar Permohonan",
+   "actor_label": "Pemohon",
+   "role_code": "pemohon"
+  },
+  {
+   "no": 2,
+   "title": "Semak & Syor",
+   "actor_label": "Pegawai Stor",
+   "role_code": "stor"
+  },
+  {
+   "no": 3,
+   "title": "Kelulusan Rasmi",
+   "actor_label": "Pegawai Pelulus",
+   "role_code": "pelulus"
+  },
+  {
+   "no": 4,
+   "title": "Sedia Stok & QR",
+   "actor_label": "Pegawai Stor",
+   "role_code": "stor"
+  },
+  {
+   "no": 5,
+   "title": "Serah Stok",
+   "actor_label": "Pegawai Stor",
+   "role_code": "stor"
+  },
+  {
+   "no": 6,
+   "title": "Cetak KEW.PS-8",
+   "actor_label": "Dokumen Rasmi",
+   "role_code": null
+  }
+ ],
+ "transitions": [
+  {
+   "from_status": null,
+   "action": "submit",
+   "role_code": "pemohon",
+   "to_status": "menunggu_semakan_stor",
+   "label_key": "act.submit",
+   "needs_note": 0
+  },
+  {
+   "from_status": "menunggu_semakan_stor",
+   "action": "review",
+   "role_code": "stor",
+   "to_status": "menunggu_kelulusan",
+   "label_key": "act.review",
+   "needs_note": 0
+  },
+  {
+   "from_status": "menunggu_semakan_stor",
+   "action": "reject",
+   "role_code": "stor",
+   "to_status": "ditolak",
+   "label_key": "act.reject",
+   "needs_note": 1
+  },
+  {
+   "from_status": "menunggu_kelulusan",
+   "action": "approve",
+   "role_code": "pelulus",
+   "to_status": "diluluskan",
+   "label_key": "act.approve",
+   "needs_note": 0
+  },
+  {
+   "from_status": "menunggu_kelulusan",
+   "action": "reject",
+   "role_code": "pelulus",
+   "to_status": "ditolak",
+   "label_key": "act.reject",
+   "needs_note": 0
+  },
+  {
+   "from_status": "diluluskan",
+   "action": "mark_processing",
+   "role_code": "stor",
+   "to_status": "dalam_proses",
+   "label_key": "act.mark_processing",
+   "needs_note": 0
+  },
+  {
+   "from_status": "diluluskan",
+   "action": "prepare",
+   "role_code": "stor",
+   "to_status": "sedia_diambil",
+   "label_key": "act.prepare",
+   "needs_note": 0
+  },
+  {
+   "from_status": "dalam_proses",
+   "action": "prepare",
+   "role_code": "stor",
+   "to_status": "sedia_diambil",
+   "label_key": "act.prepare",
+   "needs_note": 0
+  },
+  {
+   "from_status": "sedia_diambil",
+   "action": "receive",
+   "role_code": "stor",
+   "to_status": "selesai",
+   "label_key": "act.receive",
+   "needs_note": 0
+  },
+  {
+   "from_status": "sedia_diambil",
+   "action": "receive",
+   "role_code": "pemohon",
+   "to_status": "selesai",
+   "label_key": "act.receive",
+   "needs_note": 0
+  }
+ ],
+ "requests": [
+  {
+   "ref_no": "GOCART/MPS/2026/001",
+   "applicant": "a_pemohon",
+   "purpose": "Persediaan Mesyuarat Penuh Ahli Majlis Bil. 10/2026",
+   "status": "selesai",
+   "created_at": "2026-10-22T09:00:00+08:00",
+   "qr_token": "QR-GOCART-MPS-2026-001-MPS",
+   "items": [
+    {
+     "code": "STK-001",
+     "qty_requested": 5,
+     "qty_recommended": 5,
+     "qty_approved": 5,
+     "qty_issued": 5,
+     "qty_received": 5
+    },
+    {
+     "code": "STK-004",
+     "qty_requested": 2,
+     "qty_recommended": 2,
+     "qty_approved": 2,
+     "qty_issued": 2,
+     "qty_received": 2
+    },
+    {
+     "code": "STK-010",
+     "qty_requested": 1,
+     "qty_recommended": 1,
+     "qty_approved": 1,
+     "qty_issued": 1,
+     "qty_received": 1
+    }
+   ],
+   "events": [
+    {
+     "from": null,
+     "to": "menunggu_semakan_stor",
+     "action": "submit",
+     "actor": "a_pemohon",
+     "at": "2026-10-22T09:00:00+08:00",
+     "note": ""
+    },
+    {
+     "from": "menunggu_semakan_stor",
+     "to": "menunggu_kelulusan",
+     "action": "review",
+     "actor": "a_stor",
+     "at": "2026-10-22T10:15:00+08:00",
+     "note": "Baki fizikal mencukupi."
+    },
+    {
+     "from": "menunggu_kelulusan",
+     "to": "diluluskan",
+     "action": "approve",
+     "actor": "a_pelulus",
+     "at": "2026-10-22T11:30:00+08:00",
+     "note": "Diluluskan untuk mesyuarat."
+    },
+    {
+     "from": "diluluskan",
+     "to": "sedia_diambil",
+     "action": "prepare",
+     "actor": "a_stor",
+     "at": "2026-10-22T14:15:00+08:00",
+     "note": "Diserahkan di kaunter."
+    },
+    {
+     "from": "sedia_diambil",
+     "to": "selesai",
+     "action": "receive",
+     "actor": "a_pemohon",
+     "at": "2026-10-22T14:15:00+08:00",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "ref_no": "GOCART/MPS/2026/002",
+   "applicant": "a_pemohon",
+   "purpose": "Keperluan bekalan bulanan Bahagian Pentadbiran",
+   "status": "sedia_diambil",
+   "created_at": "2026-10-25T08:00:00+08:00",
+   "qr_token": "QR-GOCART-MPS-2026-002-MPS",
+   "items": [
+    {
+     "code": "STK-006",
+     "qty_requested": 10,
+     "qty_recommended": 10,
+     "qty_approved": 10,
+     "qty_issued": 10,
+     "qty_received": null
+    },
+    {
+     "code": "STK-009",
+     "qty_requested": 5,
+     "qty_recommended": 3,
+     "qty_approved": 3,
+     "qty_issued": 3,
+     "qty_received": null
+    }
+   ],
+   "events": [
+    {
+     "from": null,
+     "to": "menunggu_semakan_stor",
+     "action": "submit",
+     "actor": "a_pemohon",
+     "at": "2026-10-25T08:00:00+08:00",
+     "note": ""
+    },
+    {
+     "from": "menunggu_semakan_stor",
+     "to": "menunggu_kelulusan",
+     "action": "review",
+     "actor": "a_stor",
+     "at": "2026-10-25T08:30:00+08:00",
+     "note": "Dawai kokot dikurangkan dari 5 ke 3 kotak mengikut kuota bulanan."
+    },
+    {
+     "from": "menunggu_kelulusan",
+     "to": "diluluskan",
+     "action": "approve",
+     "actor": "a_pelulus",
+     "at": "2026-10-25T09:10:00+08:00",
+     "note": "Diluluskan mengikut syor stor."
+    },
+    {
+     "from": "diluluskan",
+     "to": "sedia_diambil",
+     "action": "prepare",
+     "actor": "a_stor",
+     "at": "2026-10-26T10:00:00+08:00",
+     "note": "Siap dibungkus."
+    }
+   ]
+  },
+  {
+   "ref_no": "GOCART/MPS/2026/003",
+   "applicant": "a_siti_sarah",
+   "purpose": "Penyediaan Laporan Pelan Pembangunan Cawangan",
+   "status": "menunggu_semakan_stor",
+   "created_at": "2026-10-28T09:15:00+08:00",
+   "qr_token": null,
+   "items": [
+    {
+     "code": "STK-002",
+     "qty_requested": 10,
+     "qty_recommended": null,
+     "qty_approved": null,
+     "qty_issued": null,
+     "qty_received": null
+    },
+    {
+     "code": "STK-013",
+     "qty_requested": 4,
+     "qty_recommended": null,
+     "qty_approved": null,
+     "qty_issued": null,
+     "qty_received": null
+    }
+   ],
+   "events": [
+    {
+     "from": null,
+     "to": "menunggu_semakan_stor",
+     "action": "submit",
+     "actor": "a_siti_sarah",
+     "at": "2026-10-28T09:15:00+08:00",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "ref_no": "GOCART/MPS/2026/004",
+   "legacy_ref": "BPSI/MPS/2026/001",
+   "applicant": "b_pemohon",
+   "purpose": "Kegunaan cetakan minit mesyuarat penuh dan pengurusan fail bahagian.",
+   "status": "menunggu_semakan_stor",
+   "created_at": "2026-11-12T09:15:00+08:00",
+   "qr_token": null,
+   "items": [
+    {
+     "code": "STK-001",
+     "qty_requested": 10,
+     "qty_recommended": null,
+     "qty_approved": null,
+     "qty_issued": null,
+     "qty_received": null
+    },
+    {
+     "code": "STK-004",
+     "qty_requested": 3,
+     "qty_recommended": null,
+     "qty_approved": null,
+     "qty_issued": null,
+     "qty_received": null
+    }
+   ],
+   "events": [
+    {
+     "from": null,
+     "to": "menunggu_semakan_stor",
+     "action": "submit",
+     "actor": "b_pemohon",
+     "at": "2026-11-12T09:15:00+08:00",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "ref_no": "GOCART/MPS/2026/005",
+   "legacy_ref": "BPSI/MPS/2026/002",
+   "applicant": "b_siti_hajar",
+   "purpose": "Penyediaan sijil penghargaan bengkel KIK & fail audit tahunan.",
+   "status": "sedia_diambil",
+   "created_at": "2026-11-11T14:30:00+08:00",
+   "qr_token": "QR-MPS-2026-002-VERIFIED",
+   "items": [
+    {
+     "code": "STK-017",
+     "qty_requested": 4,
+     "qty_recommended": 4,
+     "qty_approved": 4,
+     "qty_issued": 4,
+     "qty_received": null
+    },
+    {
+     "code": "STK-016",
+     "qty_requested": 8,
+     "qty_recommended": 8,
+     "qty_approved": 8,
+     "qty_issued": 8,
+     "qty_received": null
+    }
+   ],
+   "events": [
+    {
+     "from": null,
+     "to": "menunggu_semakan_stor",
+     "action": "submit",
+     "actor": "b_siti_hajar",
+     "at": "2026-11-11T14:30:00+08:00",
+     "note": ""
+    },
+    {
+     "from": "menunggu_semakan_stor",
+     "to": "menunggu_kelulusan",
+     "action": "review",
+     "actor": "b_stor",
+     "at": "2026-11-11T15:10:00+08:00",
+     "note": "Stok mencukupi – Disyorkan penuh seperti dimohon."
+    },
+    {
+     "from": "menunggu_kelulusan",
+     "to": "diluluskan",
+     "action": "approve",
+     "actor": "b_pelulus",
+     "at": "2026-11-11T16:05:00+08:00",
+     "note": "Diluluskan untuk kegunaan rasmi jabatan."
+    },
+    {
+     "from": "diluluskan",
+     "to": "sedia_diambil",
+     "action": "prepare",
+     "actor": "b_stor",
+     "at": "2026-11-11T16:05:00+08:00",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "ref_no": "GOCART/MPS/2026/006",
+   "legacy_ref": "BPSI/MPS/2026/003",
+   "applicant": "b_pemohon",
+   "purpose": "Keperluan alat tulis dan stapler berat bagi unit pentadbiran am.",
+   "status": "selesai",
+   "created_at": "2026-11-10T10:00:00+08:00",
+   "qr_token": "QR-MPS-2026-003-VERIFIED",
+   "items": [
+    {
+     "code": "STK-001",
+     "qty_requested": 5,
+     "qty_recommended": 5,
+     "qty_approved": 5,
+     "qty_issued": 5,
+     "qty_received": 5
+    },
+    {
+     "code": "STK-008",
+     "qty_requested": 2,
+     "qty_recommended": 2,
+     "qty_approved": 2,
+     "qty_issued": 2,
+     "qty_received": 2
+    }
+   ],
+   "events": [
+    {
+     "from": null,
+     "to": "menunggu_semakan_stor",
+     "action": "submit",
+     "actor": "b_pemohon",
+     "at": "2026-11-10T10:00:00+08:00",
+     "note": ""
+    },
+    {
+     "from": "menunggu_semakan_stor",
+     "to": "menunggu_kelulusan",
+     "action": "review",
+     "actor": "b_stor",
+     "at": "2026-11-10T10:45:00+08:00",
+     "note": "Stok mencukupi – Disyorkan 5 rim kertas & 2 unit stapler."
+    },
+    {
+     "from": "menunggu_kelulusan",
+     "to": "diluluskan",
+     "action": "approve",
+     "actor": "b_pelulus",
+     "at": "2026-11-10T11:30:00+08:00",
+     "note": "Diluluskan."
+    },
+    {
+     "from": "diluluskan",
+     "to": "sedia_diambil",
+     "action": "prepare",
+     "actor": "b_stor",
+     "at": "2026-11-10T11:30:00+08:00",
+     "note": ""
+    },
+    {
+     "from": "sedia_diambil",
+     "to": "selesai",
+     "action": "receive",
+     "actor": "b_stor",
+     "at": "2026-11-10T14:20:00+08:00",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "code": "masa_proses",
+   "target": "Sekurang-kurangnya 50% (Dari 2-5 hari kepada 15-30 minit)",
+   "mode": "computed",
+   "manual_value": null
+  },
+  {
+   "code": "borang_fizikal",
+   "target": "Sekurang-kurangnya 85% (Paperless workflow)",
+   "mode": "computed",
+   "manual_value": null
+  },
+  {
+   "code": "rekod_digital",
+   "target": "100% bagi pengguna sistem GoCart",
+   "mode": "computed",
+   "manual_value": null
+  },
+  {
+   "code": "masa_kelulusan",
+   "target": "Sekurang-kurangnya 50% melalui tandatangan digital",
+   "mode": "computed",
+   "manual_value": null
+  },
+  {
+   "code": "kepuasan",
+   "target": "Sekurang-kurangnya 80% kepuasan positif",
+   "mode": "manual",
+   "manual_value": "96.4%"
+  }
+ ],
+ "stage_baselines": [
+  {
+   "stage": "pengisian",
+   "label": "Pengisian",
+   "manual_hours": 12,
+   "from_action": null,
+   "to_action": null
+  },
+  {
+   "stage": "semakan_stor",
+   "label": "Semakan Stor",
+   "manual_hours": 0,
+   "from_action": "submit",
+   "to_action": "review"
+  },
+  {
+   "stage": "kelulusan",
+   "label": "Kelulusan",
+   "manual_hours": 48,
+   "from_action": "review",
+   "to_action": "approve"
+  },
+  {
+   "stage": "pengeluaran",
+   "label": "Pengeluaran",
+   "manual_hours": 24,
+   "from_action": "approve",
+   "to_action": "receive"
+  }
+ ],
+ "audit_log": [
+  {
+   "at": "2026-10-28T09:15:00+08:00",
+   "actor": "a_siti_sarah",
+   "action": "Mengemukakan permohonan GoCart GOCART/MPS/2026/003"
+  },
+  {
+   "at": "2026-10-26T10:00:00+08:00",
+   "actor": "a_stor",
+   "action": "Kemaskini status GOCART/MPS/2026/002 kepada Sedia Diambil"
+  }
+ ]
+}
