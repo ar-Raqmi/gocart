@@ -3,3 +3,22 @@ node_modules/
 .dev.vars
 tools/.venv/
 __pycache__/
+watchdog_alerts.log
+
+# Internal working material (MPS paper, research, prototypes, design rounds, agent logs). Kept on disk and in the local internal-history branch, never published.
+/sources/
+/research/
+/designs/
+/boards/
+/assets/
+/tools/
+/BRIEF.md
+/CONFLICTS.md
+/DISPATCH.md
+/PROGRESS-a.md
+/PROGRESS-b.md
+/SCREENS.md
+/app/CONTRACT.md
+/app/notes/
+/app/scripts/synth-history.mjs
+/app/scripts/lib/synth-*.mjs
